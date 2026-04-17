@@ -1,0 +1,143 @@
+﻿title: 初始化开始节点
+position: -421,-155
+---
+<<declare $playerName = "<b>蠕虫病毒</b>">>
+<<declare $leadNpcName = "<color=green>Windows任务计划程序</color>">>
+
+// BOSS代表三种阻碍行动的负面状态
+<<declare $blueBossName = "<color=blue>断网菇</color>">> // 代表信息焦虑
+<<declare $orangeBossName = "<color=orange>奈浓</color>">> // 代表完美主义拖延
+<<declare $greenBossName = "<color=green>散柳霖</color>">> // 代表过度规划
+===
+
+title: 开始节点
+position: -486,165
+---
+（从沉思中惊醒）等等...我刚才是不是又在制定第108版计划？
+我是{$playerName}。
+上一世，为了夺回我族圣物，我花了整整一辈子在下载文件夹里制定完美的入侵方案。
+每天都是："先收集情报"、"等条件成熟"、"找个黄道吉日"...
+结果呢？进程还没启动，就在系统更新中被默默清理了。
+
+你攥紧了拳头。
+{$playerName}: 去他的计划，这一世，我要干就完了！
+陌生的声音: 当心眼睛！
+（一道理性的光芒闪过）
+{$playerName}: 谁在说话？
+陌生的声音: 邦→邦→邦↓邦↑
+陌生的声音: 你好，我是{$leadNpcName}。
+{$leadNpcName}: 检测到您有37个未完成的启动项，是否需要设置优先级排列事项？
+-> 直接开始行动
+    {$playerName}: 排列个锤子！干就完了！
+    <<jump 在那之后>>
+-> 立即执行任务
+    {$playerName}: 直接开始！
+    <<jump 在那之后>>
+===
+
+title: 在那之后
+position: -212,168
+---
+（叮——）
+{$leadNpcName}: 警告！未经推演的贸然行动可能导致...
+{$playerName}: 闭嘴！
+（你强行启动了系统）
+
+{$leadNpcName}: 好吧...检测到三个阻碍行动的能量源。按照最优路径，建议先...
+{$playerName}: 停！不要再分析了！哪个最近就打哪个！
+===
+
+title: 入场奈浓
+position: -213,367
+---
+（你冲到了最近的程序区域）
+
+{$leadNpcName}: 正在扫描目标属性...{$orangeBossName}，特征：过度准备、反复检查...
+{$orangeBossName}: （正在仔细擦拭工具）还不是完美状态...需要继续调试...
+
+{$playerName}: 还在调试？吃我一记现学现卖！
+（你直接冲了上去）
+
+{$orangeBossName}: 等等！我还没准备好应急预案！风险评估报告也没写！
+{$playerName}: 看招！
+===
+
+title: 战胜奈浓
+position: 51,369
+---
+{$orangeBossName}: （喘着粗气）哈——哈——哈——
+{$orangeBossName}: （瘫坐在地）不可能...本浓王的计划是不会错的...
+{$playerName}: 计划？一味计划的浓王，是耳聋王！
+{$playerName}: 真正的浓王，是敢于行动的浓王！
+{$orangeBossName}: 莫非...你是传说中的赋能哥？！
+<<set $playerName = "<b>蠕虫病毒（赋能哥）</b>">>
+你笑而不语，转身离去。
+
+{$leadNpcName}: 统计：刚才战斗中你共做出xx个动作，其中xx个有高风险，不宜...
+{$playerName}: 感觉如何？
+我强行打断{$leadNpcName}的分析。
+{$leadNpcName}: （沉默）
+{$leadNpcName}: 意外地爽快。
+
+{$playerName}: 看到那边那个绿色的了吗？走走走！
+{$leadNpcName}: 但是我们应该先获取它的技能组合，甚至连名字都还尚未获取...
+{$playerName}: 边打边分析！冲啊！
+{$leadNpcName}: （这样真的没问题吗？）
+===
+
+title: 入场散柳霖
+position: 57,187
+---
+（空气中弥漫着沉重而又让人均衡的气息）
+
+{$greenBossName}: 检测到未经授权的行动！请立即停止并提交项目计划书！
+
+{$leadNpcName}: {$greenBossName}，特征：过度规划、流程至上...
+{$greenBossName}: 根据规定，你需要先填写表单A、B、C...
+{$playerName}: 填表？我现在就给你填个bug进去！
+（你直接打断了它的演讲）
+
+{$greenBossName}: 警告！严重违规！没有按照规范流程操作！
+===
+
+title: 战胜散柳霖
+position: 283,188
+---
+{$playerName}: 颗秒！
+{$greenBossName}: （在一堆破碎的表格中挣扎）我的心血啊！
+{$playerName}: 活在当下懂不懂？现在就是最好的时机！
+
+{$leadNpcName}: 我开始理解这种...莽撞的魅力了。
+{$playerName}: 最后一个在哪？我已经等不及要行动了！
+
+{$leadNpcName}: 是{$blueBossName}，它会让所有人陷入信息焦虑...
+{$playerName}: 那就让它见识见识什么叫行动力！
+===
+
+title: 入场断网菇
+position: 264,363
+---
+（整个空间布满了闪烁的信息流和未读通知）
+
+{$blueBossName}: 新消息！新文章！新教程！
+{$blueBossName}: 再不学习就落后了！快来获取别人都不知道的信息差吧！
+
+{$leadNpcName}: {$blueBossName}，特征：信息过载、焦虑不安...
+{$playerName}: 信息过载？我现在就让你彻底断网！
+===
+
+title: 战胜断网菇
+position: 502,365
+color: red
+---
+{$blueBossName}: （在网络碎屑中低语）可是...还有那么多红点通知没看...
+{$playerName}: 看再多攻略，不如亲自打一局！
+
+（随着最后一个BOSS倒下，整个系统焕发出活力的光芒）
+
+{$leadNpcName}: 系统状态：前所未有的高效运转。
+{$leadNpcName}: 所以...我们真的不需要制定个庆祝计划吗？
+{$playerName}: 庆祝？现在就庆祝！立刻！马上！
+
+（你拉着还在纠结的助手直接开始了即兴派对）
+===

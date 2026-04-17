@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7870774132301551621
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4040759579296041577}
+  - component: {fileID: 858814252126831755}
+  m_Layer: 0
+  m_Name: EffectController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4040759579296041577
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7870774132301551621}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 4.118575, y: -0.88792664, z: 0.051035404}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &858814252126831755
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7870774132301551621}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd522705da50c504f8dc67f251908100, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  shockwavePoolConfig:
+    prefab: {fileID: 4063260445538803516, guid: 8c79ac117c48d4144a7baa0dd3eb50fd, type: 3}
+    vfxType: 0
+    defaultCapacity: 20
+    maxCapacity: 100
+    collectionChecks: 1
+  explosionPoolConfig:
+    prefab: {fileID: 575972917609743633, guid: 1a60a1cc997777941851eac41cb4299a, type: 3}
+    vfxType: 0
+    defaultCapacity: 20
+    maxCapacity: 100
+    collectionChecks: 1
+  shockwaveColor: {r: 1, g: 1, b: 1, a: 1}
+  shockwaveDuration: 1
+  shockwaveStartRadius: 0
+  shockwaveEndRadius: 3
+  defaultExplosionXRotation: 0
+  explosionScale: 0.7
+  shakeDuration: 0.5
+  shakeMagnitude: 0.1
+  slowMotionTimeScale: 0.2
+  slowMotionDuration: 0.5
